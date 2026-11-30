@@ -1,0 +1,70 @@
+.gdrive-sync-status-bar {
+  cursor: pointer;
+}
+
+.gdrive-sync-modal .gdrive-sync-steps {
+  padding-left: 1.4em;
+  margin-bottom: 1em;
+}
+
+.gdrive-sync-modal .gdrive-sync-steps li {
+  margin-bottom: 0.4em;
+}
+
+.gdrive-sync-error {
+  color: var(--text-error);
+  font-weight: 500;
+}
+
+.gdrive-sync-status-msg {
+  min-height: 1.4em;
+  margin-top: 0.5em;
+}
+
+.gdrive-sync-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+
+.gdrive-sync-badge {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 0.85em;
+}
+
+.gdrive-sync-badge-error {
+  border-color: var(--text-error);
+  color: var(--text-error);
+}
+
+.gdrive-sync-log-list {
+  max-height: 360px;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 0.6em;
+  font-family: var(--font-monospace);
+  font-size: 0.82em;
+}
+
+.gdrive-sync-log-row {
+  padding: 3px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  word-break: break-word;
+}
+
+.gdrive-sync-log-row:last-child {
+  border-bottom: none;
+}
+
+.gdrive-sync-log-warn {
+  color: var(--text-warning);
+}
+
+.gdrive-sync-log-error {
+  color: var(--text-error);
+}

@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-gdrive-sync",
+  "name": "Google Drive Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Two-way sync for your Obsidian vaults with Google Drive using OAuth 2.0 (Desktop & Mobile).",
+  "author": "Local Plugin",
+  "isDesktopOnly": false
+}
